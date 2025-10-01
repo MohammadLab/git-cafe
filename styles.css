@@ -9,4 +9,3 @@ header { background: #fafafa; border-bottom: 1px solid #ddd; }
 nav a { text-decoration: none; margin-right: .5rem; }
 nav a[aria-current="page"] { font-weight: 600; }
 /* note: adjusted main width on feature branch */
-header { background: #ff0000; color: white; }
