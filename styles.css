@@ -9,3 +9,10 @@ header { background: #fafafa; border-bottom: 1px solid #ddd; }
 nav a { text-decoration: none; margin-right: .5rem; }
 nav a[aria-current="page"] { font-weight: 600; }
 /* note: adjusted main width on feature branch */
+ul {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+li {
+  margin: 0.25rem 0;
+}
