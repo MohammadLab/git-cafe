@@ -5,3 +5,4 @@ header { border-bottom: 1px solid #ccc; }
 h1 { margin: .5rem 0; }
 footer { margin: 2rem 0; border-top: 1px solid #ccc; padding-top: .5rem; }
 main { max-width: 60ch; margin: 0 auto; }
+header { background: #fafafa; border-bottom: 1px solid #ddd; }
